@@ -158,6 +158,6 @@ For writing a save file to a GB/GBC cart, make sure the game is inserted (as abo
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/5bb3031c-ec65-4fcb-98a0-4cd957a92965)
 
 <br />
-GBA is a bit more complex than GB/GBC, in that there are 3 different save types that games used. GBA games also don't have that sort of data available to the RetroBlaster automatically, so to figure out what game uses what save, and how big the game is, go to [this website](http://offlinelistgba.free.fr/).
+GBA is a bit more complex than GB/GBC, in that there are 3 different save types that games used. GBA games also don't have that sort of data available to the RetroBlaster automatically, so to figure out what game uses what save, and how big the game is, go to [this website](http://offlinelistgba.free.fr/)
 
 We'll cover more on finding GBA ROM and save info on the next page.
