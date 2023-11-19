@@ -43,6 +43,7 @@
 
 5) Download the newest RetroBlaster software, if you haven't already. The newest version is available on the [RetroStage GitHub Page](https://github.com/retrostage/RetroBlaster) (https://github.com/retrostage/RetroBlaster).
 
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/79d07d5c-ce27-494a-be78-9a329e9a0e11)
 6) Games, when inserted into their corresponding adapter, will have their cartridge label facing towards the Activity LED. GB/GBC/GBA, TG-16, and other handheld console games will usually have their label facing towards the ceiling, because of how they sit in their adapters, unless otherwise noted. _**If your game’s label is facing the USB port, then you have it in backwards!**_
 
 7) Once the download is complete, open the RetroBlaster software.
@@ -68,16 +69,16 @@
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/f2bc7abe-e20d-4cf9-8de0-8fa4913740d8)
 <br />
 <br />
-**Mapper Type**: Here is w[here](https://consolemods.org/wiki/RetroBlaster#NES_Mapper_Database_Info) you select what mapper your game uses. This part may seem confusing, but there is a very helpful website that makes this easy (more about finding mappers here).
+**Mapper Type**: Here is where you select what mapper your game uses. This part may seem confusing, but there is a very helpful website that makes this easy (more about finding mappers below).
 
 **Write ROM**: Once you Click this it will prompt you to select a ROM file, and once selected, it will begin writing. Once the write is complete, your Blaster cartridge should be ready to play in an NES console!
 **Note**: This will write the game to a NES Blaster cartridge ([sold separately](https://retrostage.net/)). This will NOT allow writing new game data to normal NES games.
 
-**Dump Cart**: This dumps the game data (PRG and CHR data) from the NES cart and puts it into a ROM file that you can play in an emulator or other flash cart device. It asks you the PRG, CHR and WRAM sizes (if applicable). More info on this (more about finding mappers [here](https://consolemods.org/wiki/RetroBlaster#NES_Mapper_Database_Info)).
+**Dump Cart**: This dumps the game data (PRG and CHR data) from the NES cart and puts it into a ROM file that you can play in an emulator or other flash cart device. It asks you the PRG, CHR and WRAM sizes (if applicable). 
 
 **Write SRAM**: This will write a save game file (SRAM) to a NES cartridge. It will prompt you to select the save file, and then attempt to write it to the cartridge. Ensure you’ve selected the right mapper first.
 
-**Dump SRAM**: This will dump the save game data. Depending on the mapper you chose, it may ask how much save data to dump. More info for that (more about finding mappers [here](https://consolemods.org/wiki/RetroBlaster#NES_Mapper_Database_Info)).
+**Dump SRAM**: This will dump the save game data. Depending on the mapper you chose, it may ask how much save data to dump. 
 <br />
 <br />
 
@@ -157,7 +158,34 @@ For writing a save file to a GB/GBC cart, make sure the game is inserted (as abo
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/5bb3031c-ec65-4fcb-98a0-4cd957a92965)
 
-<br />
-GBA is a bit more complex than GB/GBC, in that there are 3 different save types that games used. GBA games also don't have that sort of data available to the RetroBlaster automatically, so to figure out what game uses what save, and how big the game is, go to [this website](http://offlinelistgba.free.fr/)
+GBA is a bit more complex than GB/GBC, in that there are 3 different save types that games used. GBA games also don't have that sort of data available to the RetroBlaster automatically, so to figure out what game uses what save, and how big the game is, go to [http://offlinelistgba.free.fr/](http://offlinelistgba.free.fr/).
 
-We'll cover more on finding GBA ROM and save info on the next page.
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/f0c19f5d-c980-48e4-9936-3c2fd163c258)
+**IMPORTANT - When interfacing with GBA games, make sure to first set the voltage switch on the RetroBlaster to 3V! Otherwise you'll be putting too much voltage into the game, which can damage it if left too long.**
+
+To write a game to a GBA Blaster cartridge ([sold separately](https://retrostage.net/)), insert the Blaster into the GB/GBC/GBA adapter, and then click Write ROM. This will prompt you to select the game to write. If the game doesn’t boot up in the console, make sure it works in an emulator, and that it’s a valid GBA ROM file!
+
+For dumping a GBA game ROM, you'll need the ROM size first. Look on the next page for how to get that information.
+
+For dumping or writing the save files, you'll need the save type that the game uses first (see the next section for more info). Once you have the save type, simply click on the button corresponding to that save type, for writing or dumping.
+
+#### **GBA ROM Header Information**
+
+As mentioned on the previous page, go to [this website](http://offlinelistgba.free.fr/) (http://offlinelistgba.free.fr/).
+
+
+Once there, enter the name of the game you're trying to work with in the search bar.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/d294a524-f5d0-4584-90e7-83a73803f37b)
+
+In our example, we'll be looking Metroid Fusion. Once we've hit Search, the next page will show us some games (or just one, if you’ve typed the name exactly).
+
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/cbce821c-2fd0-4852-98fc-a434e7491f7b)
+
+The information we want is “Save type” and “Mbits”. In the example above, our save type is “Sram_v112” - the v112 isn’t important to us, but we now know it uses SRAM. Great!
+
+Next is “Mbit” - that is the file size. Don't let the number fool you, though! That size is in Mbits, not MBytes. 64Mbits is actually 8MBytes!
+The RetroBlaster is expecting the file size is MBytes, so to get that number we just take the number in Mbits and divide by 8. 64 / 8 = 8. Easy!
+
+So now we know the game is 8MByte in size, and uses SRAM. That is all the information we need to properly dump this GBA game! Use that website whenever you're not sure what sizes to use.
