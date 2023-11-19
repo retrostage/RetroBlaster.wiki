@@ -7,7 +7,7 @@
 <br />
 [NES Adapter Tab Interface](#nes-adapter-tab-interface)
 <br />
-[]()
+[SNES Adapter Tab Interface](#snes-adapter-tab-interface)
 
 ## **Get to Know the Hardware**
 <br />
@@ -119,3 +119,45 @@ Some games, like ones that use the ANROM mapper, will instead show their mapper 
 Lastly is WRAM. It says 8KB, so we need to tell the RetroBlaster that No, the game doesn't use “SRAM for battery-backed saving”. SMB3 doesn’t actually have a save feature, but it still uses SRAM as extra RAM for the console - just a fun fact! MMC3 games only ever have 8KB of SRAM max, so the RetroBlaster will just ask if it’s present or not as it doesn't need to set specific sizes. Other mappers, like MMC1, may have different SRAM sizes.
 
 That’s it! We have all the information we need to dump this game. Some other mappers will have “Horizontal” or “Vertical” in the “Mirroring” column (circled in blue). For those, the RetroBlaster will ask if it’s Horizontal or Vertical mirroring - just enter H or V, respectively.
+<br />
+<br />
+
+### **SNES Adapter Tab Interface**
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/19743ade-7036-4706-841a-e13be76b3840)
+<br />
+Most SNES games have some internal information that the RetroBlaster can use to automatically detect what size the game is, and all other important info. If that info isn’t found, the RetroBlaster will throw an error, as it usually means the game isn’t being read properly. Make sure the game cartridge connector has been cleaned, and try again.
+
+To write a game to a SNES Blaster cartridge ([sold separately](https://retrostage.net/)), insert the SNES Blaster (with the battery side facing toward the USB port) and then click Write ROM. This will prompt you to select the game to write. Any game that doesn't use an enhancement chip can be written to the SNES Blaster. A complete list of incompatible games is found [here](https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips) (https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips).
+
+For dumping a SNES cartridge, make sure the voltage switch is set to 5V and pop your game in with the cartridge label facing towards the Activity LED on the RetroBlaster. Click the Dump ROM button, enter the name that you’d like the ROM file to have, and the RetroBlaster will do the rest! The dumped file should work in any emulator or flash cart device.
+
+For dumping SRAM, as above, make sure the game is inserted into the SNES adapter and click Dump SRAM. Name the file, and the RetroBlaster will dump the save data to a file. This file should work in any emulator or flash cart device.
+
+For writing a save file to a SNES cart, make sure the game is inserted (as above) and click the Write SRAM button. It will prompt you to select the save file you’d like to use. If the save file you’re attempting to write doesn’t match the expected SRAM size of the game, the RetroBlaster will give you an error. Double check that you’re writing a proper save file!
+<br />
+<br />
+### **GB/GBC Adapter Tab Interface**
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/ec05c506-77e9-46a3-8516-be3385f0e80f)
+<br />
+
+Most GB/GBC games have some internal information that the RetroBlaster can use to automatically detect what size the game is, and all other important info. If that info isn’t found, the RetroBlaster may throw an error or dump the wrong file size. This usually means the game isn’t being read properly. Make sure the game cartridge connector has been cleaned, and try again.
+
+To write a game to a GB/GBC Blaster cartridge ([sold separately](https://retrostage.net/)), insert the Blaster into the GB/GBC adapter, and then click Write ROM. This will prompt you to select the game to write. If the game doesn’t boot up in the console, make sure it works in an emulator, and that it’s a valid GB/GBC ROM file!
+
+For dumping a GB/GBC cartridge, make sure the voltage switch is set to 5V and pop your game into the GB/GBC adapter. Click the Dump ROM button, enter the name that you'd like the ROM file to have, and the RetroBlaster will do the rest! The dumped file should work in any emulator or flash cart device. The file extension will default to “.gb”, but you can select “.gbc” from the “Save as type:” drop down box in the save prompt window, if dumping a GameBoy Color game.
+
+For dumping SRAM, as above, make sure the game is inserted into the GB/GBC adapter and click Dump SRAM. Name the file, and the RetroBlaster will dump the save data to a file. This file should work in any emulator or flash cart device.
+
+For writing a save file to a GB/GBC cart, make sure the game is inserted (as above) and click the Write SRAM button. It will prompt you to select the save file you'd like to use. If the save file you’re attempting to write doesn’t match the expected SRAM size of the game, the RetroBlaster will give you an error. Double check that you’re writing a proper save file!
+<br />
+<br />
+
+### **GBA Adapter Tab Interface**
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/5bb3031c-ec65-4fcb-98a0-4cd957a92965)
+
+<br />
+GBA is a bit more complex than GB/GBC, in that there are 3 different save types that games used. GBA games also don't have that sort of data available to the RetroBlaster automatically, so to figure out what game uses what save, and how big the game is, go to [this website](http://offlinelistgba.free.fr/).
+
+We'll cover more on finding GBA ROM and save info on the next page.
