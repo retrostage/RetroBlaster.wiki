@@ -1,5 +1,13 @@
 # Contents
-[hardware](get-to-know-your-hardware)
+[Get to Know the Hardware](#get-to-know-your-hardware)
+<br />
+[How to Set Up](#how-to-set-up)
+<br />
+[Get to Know the Software](#get-to-know-the-software)
+<br />
+[NES Adapter Tab Interface](#nes-adapter-tab-interface)
+<br />
+[]()
 
 ## **Get to Know the Hardware**
 <br />
@@ -54,8 +62,7 @@
 <br />
 <br />
 
-**NES Adapter Tab Interface**
-<br />
+### **NES Adapter Tab Interface**
 <br />
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/f2bc7abe-e20d-4cf9-8de0-8fa4913740d8)
@@ -74,7 +81,7 @@
 <br />
 <br />
 
-### **NES Mapper Database Info**
+#### **NES Mapper Database Info**
 <br />
 In order to find out what mapper your game uses, there is a fantastic website resource for that: [The NES Cart Database](https://nescartdb.com/) (https://nescartdb.com/)!
 
