@@ -1,4 +1,7 @@
-**Get to Know the Hardware**
+# Contents
+[hardware](get-to-know-your-hardware)
+
+## **Get to Know the Hardware**
 <br />
 <br />
 
@@ -18,7 +21,7 @@
 <br />
 <br />
 
-**How To Set Up**
+## **How To Set Up**
 
 1) Insert the included USB cable into the USB port on the RetroBlaster.
 
@@ -39,7 +42,7 @@
 <br />
 
 
-**Get to Know The Software**
+## **Get to Know The Software**
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/4f4ad605-04be-4018-9936-6865f148bb71)
 <br />
@@ -71,7 +74,7 @@
 <br />
 <br />
 
-**NES Mapper Database Info**
+### **NES Mapper Database Info**
 <br />
 In order to find out what mapper your game uses, there is a fantastic website resource for that: [The NES Cart Database](https://nescartdb.com/) (https://nescartdb.com/)!
 
@@ -85,4 +88,27 @@ Go to the circled area on that page (shown above), and enter the name of the gam
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/afacfcf8-eeb3-4417-8223-6e0f24294640)
 
+<br />
 
+Then click "Go".
+
+Then you'll see a large list of titles that are close to what searched for. In our example, we want to click on Super Mario Bros 3. (with the USA flag, as our copy is a USA release of the game).
+<br />
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/5359c13f-a59a-471f-9776-ae2167212822)
+
+<br />
+Now we'll see a page like this. We've circled the important parts:
+<br />
+<br />
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/8a95fa02-5592-48c5-a210-cad4e5dde195)
+<br />
+Where it says PRG0 and CHR0, that refers to the game data. We need to remember that PRG is 256KB and CHR is 128KB. Those values will be asked by the RetroBlaster software so it can dump the right data.
+
+Near the bottom we circled “Nintendo MMC3’. This is the mapper the game uses, which we'll select from the Mapper type list in the RetroBlaster software.
+
+Some games, like ones that use the ANROM mapper, will instead show their mapper in the PCB Class row, circled in blue. For ANROM, it would say NES-ANROM, or similar.
+
+Lastly is WRAM. It says 8KB, so we need to tell the RetroBlaster that No, the game doesn't use “SRAM for battery-backed saving”. SMB3 doesn’t actually have a save feature, but it still uses SRAM as extra RAM for the console - just a fun fact! MMC3 games only ever have 8KB of SRAM max, so the RetroBlaster will just ask if it’s present or not as it doesn't need to set specific sizes. Other mappers, like MMC1, may have different SRAM sizes.
+
+That’s it! We have all the information we need to dump this game. Some other mappers will have “Horizontal” or “Vertical” in the “Mirroring” column (circled in blue). For those, the RetroBlaster will ask if it’s Horizontal or Vertical mirroring - just enter H or V, respectively.
