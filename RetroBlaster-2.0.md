@@ -385,3 +385,59 @@ Make sure the RetroBlaster is unplugged, and then right click the “usbFix.bat�
 
 You’ll see this program window pop up.
 
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/81ff74f1-7b5e-4169-8508-f140f4b0acf8)
+
+
+Press any key on your keyboard to run the fix. Once it’s done, press any key again to quit.
+
+**We only need to run this once. After that we can safely delete the program. **
+
+Once this program is done, go back and finish the steps earlier to complete the firmware update. You'll now need to plug the RetroBlaster back in and get back into DFU mode, and Windows should now recognize the device properly.
+
+CANNOT GET INTO DFU MODE: This usually happens if there is a cartridge inserted into the RetroBlaster when you're trying to get into DFU mode. Remove any cartridge from the adapter, make sure the RetroBlaster voltage switch is set to 5V, and try pressing the DFU button again.
+
+**IF THE ISSUE YOU'RE HAVING IS DIFFERENT THAN THE ABOVE, [contact RetroStage support here](https://retrostage.net/?page_id=121)**
+
+## **FAQ**
+
+**Q: RETROBLASTER SOFTWARE CAN’T FIND THE DEVICE ON WINDOWS 7 (OR XP)**
+
+A: You need to run the “serial_install.exe” program found in the “drivers” folder with your RetroBlaster software. Right click the program and select “Run as administrator’, then follow the prompts. This installs the USB COM driver that the RetroBlaster requires. Windows versions newer than that have driver support natively.
+
+**Q: HOW DO I USE THIS ON MY MAC / LINUX MACHINE?**
+
+A: You can't, officially, at this time. Only Windows is supported, currently. A Python port is planned in the future, but no ETA on that right now. You can get around this by running a Windows VM on your Linux or Mac, but if you run into driver problems while using a VM we can't provide support.
+
+**Q: MY GAME DUMP DOESN’T WORK / IS GLITCHY**
+
+A: Make sure you selected the right file size (if applicable), and that you’ve cleaned the cartridge connectors of your game. A great method to clean them is a Q-tip and some isopropyl alcohol. Put some alcohol on the Q-tip, and rub it along both sides of the game’s connector. Let it dry for a minute, and then try again.
+
+**Q: MY BLASTER CARTRIDGE GIVES AN ERROR “Flash ROM type not found!”**
+
+A: You might have the voltage set wrong (3V for GBA or N64, otherwise 5V), or your Blaster cartridge is inserted backwards! If you're not sure, unplug the USB, take a picture of how you have it set up and email [/cdn-cgi/l/email-protection [email protected]] - or ask on the RetroStage Discord server.
+
+**Q: WHICH WAY DO I INSERT A GAME?**
+
+A: lf the game is in a cartridge shell, the label side will ALWAYS face the Activity LED. If it’s a handheld console game like GameBoy or uses HuCards (TG-16), the label will face upward.
+
+**Q: WHICH WAY DO I INSERT A SNES or N64 BLASTER CARTRIDGE?**
+
+A: If it’s installed in a cartridge, then the label side of the cartridge faces the Activity LED. If it’s not in a cartridge shell, then the components on the Blaster will face towards the USB port. SNES and N64 (and Famicom) are the only cartridges that have the circuit board sit “backwards” when in a console.
+
+**Q: MY N64 GAME WROTE FINE, BUT WON’T BOOT**
+
+A: Make sure the game you wrote is from the same region as your N64. Writing a PAL game to your Blaster will make it not work in an NTSC machine, and vice versa. Also, make sure your game works in an Emulator - if it doesn't boot in an emulator, it almost definitely won't boot on the console.
+
+**Q: WHY DOES THE USB DISCONNECT AND RECONNECT WHEN A GAME IS INSERTED?**
+
+A: If this happens, it’s because the USB port toggled on/off when extra power was requested. This is most common to happen when using a Blaster cartridge, and does not indicate a problem.
+
+**Q: ATMEL FLIP SAYS THE FIRMWARE FILE IS CORRUPT**
+
+A: You didn’t download the firmware file properly. Go back to the Firmware update pages and follow the file download instructions exactly.
+
+**Q: RETROBLASTER SOFTWARE CRASHES**
+
+A: You need to install Microsoft .NET 4.0 or higher. .NET 4.0 is included in the “drivers” folder of the RetroBlaster software.
+
+**FOR ALL OTHER TECH SUPPORT INQUIRIES, you can reach [support](https://retrostage.net/?page_id=121), contact via [Twitter / X](https://twitter.com/RetroStage_PCB), or [on the RetroStage Hub Discord server](https://discord.com/invite/n5BE7jNGGE)**
