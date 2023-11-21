@@ -8,6 +8,22 @@
 [NES Adapter Tab Interface](#nes-adapter-tab-interface)
 <br />
 [SNES Adapter Tab Interface](#snes-adapter-tab-interface)
+<br />
+[GB/GBC Adapter Tab Interface](#gbgbc-adapter-tab-interface)
+<br />
+[GBA Adapter Tab Interface](#gba-adapter-tab-interface)
+<br />
+[N64 Adapter Tab Interface](#n64-adapter-tab-interface)
+<br />
+[Sega Genesis/MD Adapter Tab Interface](#sega-genesis-adapter-tab-interface)
+<br />
+[TG-16 / PCEngine Adapter Tab Interface](#turbo-grafx-16--pc-engine-tab-interface)
+<br />
+[Misc. Tab Interface](#misc-tab-interface)
+<br />
+[Updating Firmware](#updating-firmware)
+<br />
+[FAQ](#faq)
 
 ## **Get to Know the Hardware**
 <br />
@@ -249,7 +265,7 @@ Double check that you’re writing a proper save file for that game!
 
 <br />
 
-### **Turbo Grafx 16 & PC Engine Tab Inteface**
+### **Turbo Grafx 16 & PC Engine Tab Interface**
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/64274097-f856-431c-9c6d-6565032e131b)
 
