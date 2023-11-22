@@ -13,6 +13,8 @@
 
 **Adapter Slot**: This is where you will insert the **Mini Adapters** when you want to interface with a game cartridge. Do not attempt to put game cartridges directly into the Adapter Slot - game cartridges must be inserted into a Mini Adapter!
 
+------
+
 ## How To Set Up
 
 1) Insert the small end of the included USB-C cable into your RetroBlaster Mini, and the other end into your PC.
@@ -27,6 +29,8 @@
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/a6f1feb2-ab66-47d7-8ed5-be5ccf4d623b)
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c60ad723-33f9-4a3a-bc29-d3ae97323221) **IMPORTANT - Each Mini Adapter is labeled with "Label Side" text - make sure your game is inserted with the label facing the correct side otherwise you may short circuit both the RetroBlaster Mini and your game.**
+
+------
 
 ## Get To Know The Software
 
@@ -49,6 +53,8 @@ There are several tabs here, one for each console that the RetroBlaster Mini sup
 - **Status Window**: This is where all current status is displayed as you are using the RetroBlaster Mini. Any important messages or current activity is going to be displayed here.
 - **Progress Bar**: This will show how far along any particular operation is. You will see it start to fill up with green as your current task is being worked on. Once the green bar is full, the operation will be completed.
 - **"Don't play sound when finished" checkbox**: If this box is checked, the fanfare that normally plays when an operation was completed successfully will not play. If this has been checked, it will remain checked every time you start up the RetroBlaster software.
+
+------
 
 ### NES/FC Adapter Tab
 
@@ -137,6 +143,8 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.**
 
+------
+
 ### SNES/SFC Adapter Tab
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/1734c4be-80cf-445d-97d4-82b1c7cb3e0e)
@@ -151,6 +159,8 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 
 - **Dump SRAM**: This will dump the save data from any SNES/SFC game (including our SNES Blaster), which you can then use with any emulator, flash cart, or SNES Blaster. You will need to make sure both the game and the save file have the same game name (ex - "Secret of Mana.sfc" and "Secret of Mana.srm").
 
+------
+
 ### GameBoy/GBC Adapter Tab
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/04ab33a0-4582-471f-8a92-415d0caadc43)
@@ -164,6 +174,8 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 - **Write SRAM**: This will write save game data to any GameBoy/GBC game cartridge (including our GameBoy Blaster). 
 
 - **Dump SRAM**: This will dump the save data from any GameBoy/GBC game (including our GameBoy Blaster), which you can then use with any emulator, flash cart, or GameBoy Blaster. You will need to make sure both the game and the save file have the same game name (ex - "Donkey Kong Land.gb" and "Donkey Kong Land.sav").
+
+------
 
 ### GBA Adapter Tab
 
@@ -191,6 +203,8 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 
 - **Write Flash**: This will write Flash save game data to any retail GBA game cartridge.
 
+------
+
 ### N64 Adapter Tab
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/a798300e-062f-4804-96e8-f6b6da3ca37c)
@@ -215,6 +229,8 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 
 - **Write FlashRAM**: This will write FlashRAM save game data to any retail N64 game cartridge.
 
+------
+
 ### Sega Genesis/MD/32x Adapter Tab
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/ae7efaae-48ef-4258-9729-6399b86bc099)
@@ -228,6 +244,8 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 - **Write SRAM**: This will write save game data to any Sega Genesis/MegaDrive or 32x game cartridge (including our Sega Blaster). 
 
 - **Dump SRAM**: This will dump the save data from any Sega Genesis/MegaDrive or 32x game (including our Sega Blaster), which you can then use with any emulator, flash cart, or Sega Blaster. You will need to make sure both the game and the save file have the same game name (ex - "King Colossus.md" and "King Colossus.srm").
+
+------
 
 ### TG-16/PCE Adapter Tab
 
@@ -245,6 +263,8 @@ This is interfacing with Turbo Grafx 16 and PC Engine HuCards, as well as our Tu
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **IMPORTANT: You must select the right type of HuCard when dumping. You cannot dump a PC Engine HuCard with the "Dump TG-16 HuCard" button, and vice versa, otherwise your dump will not work.**
 
+------
+
 ### Misc Adapter Tab
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/0cdda608-6ae3-458e-bdff-aa2499bbc83f)
@@ -260,6 +280,8 @@ N64 GS devices are inserted just like any standard N64 game, with the label faci
 - **Dump N64 GameShark Firmware**: This will dump the existing firmware from the N64 GameShark. Name your file and click the Save button. Keep this file somewhere safe, because if you accidentally brick your GS by writing the wrong firmware you can always write this file back to it.
 
 - **Write N64 GameShark Firmware**: Select the new firmware file you want to write. Ideally, you only want to write firmware that is for your same hardware version, but lots of users have had luck writing firmware from a different hardware version to their device. If you try one and it doesn’t work, just try a different version. Worst case scenario is you don’t find one that works, in which case just write your original firmware back to the device.
+
+------
 
 ## Updating Firmware
 
@@ -283,6 +305,8 @@ Once you have the update file, you need to get your RetroBlaster Mini ready for 
 
 5) Once the update is complete, a window will pop up with that the update was completed successfully and will show you the new firmware version number running on your RetroBlaster Mini. Your RetroBlaster Mini is now updated!
 
+------
+
 ## Troubleshooting Firmware Update Issues
 
 If you run into an error during a firmware update, check the Activity LED on your RetroBlaster Mini:
@@ -297,6 +321,7 @@ If you run into an error during a firmware update, check the Activity LED on you
 
 With your RetroBlaster USB-C cable **unplugged**, short the two pins shown in the picture together with a paper clip, safety pin or any other conductive wire, and then plug in your USB-C cable to the RetroBlaster Mini. You should see the Activity light flash and then stay solid blue. Your RetroBlaster Mini is now in Bootloader mode, and the wire/paper clip can be removed. Proceed with doing a Firmware update normally.
 
+------
 
 ## FAQ
 
@@ -331,6 +356,8 @@ With your RetroBlaster USB-C cable **unplugged**, short the two pins shown in th
 **Q**: RETROBLASTER SOFTWARE CRASHES WITH A ".NET" ERROR...WHAT HAPPENED?
 
 **A**: You need to install Microsoft .NET 4.0 or higher. .NET 4.0 is included in the “drivers” folder of the RetroBlaster software.
+
+------
 
 ## Support
 
