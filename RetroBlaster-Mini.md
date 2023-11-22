@@ -135,4 +135,84 @@ Our NES Blasters are all labelled, so select the one that corresponds to your NE
 
 After you've selected which mapper/board type, click on "Write ROM" then select the appropriate ROM file that corresponds to the mapper/board type. The file will write, and once the task is completed you can play your Blaster cartridge on any compatible NES console.
 
-![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.**
+
+### SNES/SFC Adapter Tab
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/1734c4be-80cf-445d-97d4-82b1c7cb3e0e)
+
+- **Write ROM**: This allows writing SNES ROM files to our SNES Blaster products. Select your game ROM, and writing will begin. Please note that games that use [Enhancement Chips](https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips) are not supported by the SNES Blaster.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **^^We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.^^**
+
+- **Dump ROM**: This will dump your SNES/SFC game data into a ROM file that you can use in your favorite emulator, flash cart, or SNES Blaster. If the "Manual Dump Size" box is checked, you will be asked to enter how many KB (kilobytes) of data you want to dump.
+
+- **Write SRAM**: This will write save game data to any SNES/SFC game cartridge (including our SNES Blaster). 
+
+- **Dump SRAM**: This will dump the save data from any SNES/SFC game (including our SNES Blaster), which you can then use with any emulator, flash cart, or SNES Blaster. You will need to make sure both the game and the save file have the same game name (ex - "Secret of Mana.sfc" and "Secret of Mana.srm").
+
+### GameBoy/GBC Adapter Tab
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/04ab33a0-4582-471f-8a92-415d0caadc43)
+
+- **Write ROM**: This allows writing GB/GBC ROM files to our GameBoy Blaster products. Select your game ROM, and writing will begin.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **^^We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.^^**
+
+- **Dump ROM**: This will dump your GameBoy/GBC game data into a ROM file that you can use in your favorite emulator, flash cart, or GameBoy Blaster.
+
+- **Write SRAM**: This will write save game data to any GameBoy/GBC game cartridge (including our GameBoy Blaster). 
+
+- **Dump SRAM**: This will dump the save data from any GameBoy/GBC game (including our GameBoy Blaster), which you can then use with any emulator, flash cart, or GameBoy Blaster. You will need to make sure both the game and the save file have the same game name (ex - "Donkey Kong Land.gb" and "Donkey Kong Land.sav").
+
+### GBA Adapter Tab
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/7b53dd3c-7aee-4fba-b1d6-728deb72e425)
+
+- **Write ROM**: This allows writing GBA ROM files to our GBA Blaster products. Select your game ROM, and writing will begin. The RetroBlaster software automatically converts games that use EEPROM or Flash save types into compatible SRAM saves for the GBA Blaster.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **^^We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.^^**
+
+- **Write Save**: Use this option when writing SRAM, EEPROM or Flash saves to a GBA Blaster **only**. For normal retail games, use the other Write buttons.
+
+- **Dump ROM**: This will dump your GBA game data into a ROM file that you can use in your favorite emulator, flash cart, or GBA Blaster. Most games will have their file sizes detected automatically. If the game isn't recognized, or if the "Manual Dump Size" box is checked, you will be asked to enter how many MB (Megabytes) of data you want to dump. 
+
+- **Dump SRAM**: This will dump the SRAM data from any GBA game (including our GBA Blaster). Note: You will select this option whenever dumping save game data from the GBA Blaster.
+
+- **Dump EEPROM**: This will dump the EEPROM data from a GBA game. 
+
+- **Dump Flash**: This will dump the Flash save data from a GBA game. 
+
+**IMPORTANT** You will need to make sure both the game and the save file have the same name (ex - "Metroid Fusion.gba" and "Metroid Fusion.srm").
+
+- **Write SRAM**: This will write SRAM save game data to any retail GBA game cartridge.
+
+- **Write EEPROM**: This will write EEPROM save game data to any retail GBA game cartridge.
+
+- **Write Flash**: This will write Flash save game data to any retail GBA game cartridge.
+
+### N64 Adapter Tab
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/a798300e-062f-4804-96e8-f6b6da3ca37c)
+
+- **Write ROM**: This allows writing N64 ROM files to our N64 Blaster products. Select your game ROM, and writing will begin. Please note that games that use FlashRAM for saving, or games that use a RTC (real-time clock) are **NOT** supported.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **^^We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.^^**
+
+- **Dump ROM**: This will dump your N64 game data into a ROM file that you can use in your favorite emulator, flash cart, or N64 Blaster. Most games will have their file sizes detected automatically. If the game isn't recognized, or if the "Manual ROM Dump" box is checked, you will be asked to enter how many MB (Megabytes) of data you want to dump. 
+
+- **Dump SRAM**: This will dump the SRAM data from any N64 game (including our N64 Blaster). If the game you have inserted doesn't use this save type, you will be prompted to use a different option, unless the "Manual Save Dump" checkbox is checked.
+
+- **Dump EEPROM**: This will dump the EEPROM data from a N64 game (including our N64 Blaster).  If the game you have inserted doesn't use this save type, you will be prompted to use a different option, unless the "Manual Save Dump" checkbox is checked.
+
+- **Dump FlashRAM**: This will dump the FlashRAM save data from a N64 game. If the game you have inserted doesn't use this save type, you will be prompted to use a different option, unless the "Manual Save Dump" checkbox is checked. 
+
+**IMPORTANT** You will need to make sure both the game and the save file have the same name (ex - "Zelda 64.z64" and "Zelda 64.sra").
+
+- **Write SRAM**: This will write SRAM save game data to any N64 game cartridge (including our N64 Blaster).
+
+- **Write EEPROM**: This will write EEPROM save game data to any retail N64 game cartridge (including our N64 Blaster).
+
+- **Write FlashRAM**: This will write FlashRAM save game data to any retail N64 game cartridge.
+
+
