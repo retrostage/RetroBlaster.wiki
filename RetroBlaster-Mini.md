@@ -54,7 +54,7 @@ There are several tabs here, one for each console that the RetroBlaster Mini sup
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/fb250de4-da78-4467-b6b4-73e5362546ce)
 
-**Mapper Type**: This is where you select what type of NES/FC cartridge you are going to be interacting with. By will be set to "Auto Detect" by default, and is the recommended option when dumping most NES/Famicom games. Notable types:
+**Mapper Type**: This is where you select what type of NES/FC cartridge you are going to be interacting with. It will be set to "Auto Detect" by default, and that is the recommended option when dumping most NES/Famicom games. Notable other types:
 - **NES Discrete Blaster Pro**: Use this option when writing games to our NES Discrete Blaster Pro cartridge.
 - **NES MMC Blaster Lite**: Use this option when writing games to our NES MMC Blaster Lite cartridge.
 
@@ -118,9 +118,9 @@ Select "Auto Detect" from the Mapper Type menu, or select the mapper the game us
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **IMPORTANT** If you plan to use the save data with an emulator, make sure you've also dumped the game ROM from your cartridge. You will also need to make sure both the game and the save file have the same game name (ex - "The Legend of Zelda.nes" and "The Legend of Zelda.sav").
 
-#### NES Blaster
+#### Write ROM (NES Blasters only)
 
-This button is used exclusively by our NES Blaster products. When used with our NES Blasters, you can write NES ROM files and then play them on a real console.
+This button is used exclusively by our NES Blaster products. When used with our NES Blasters, you can write NES ROM files to our Blaster cartridges and then play them on a real console.
 
 "Auto Detect" does not work when writing games, so you will need to specify what NES Blaster you're writing to. There are several options:
 
