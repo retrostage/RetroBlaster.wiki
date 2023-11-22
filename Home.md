@@ -1,6 +1,6 @@
 Welcome to the RetroBlaster wiki!
 
-The RetroBlaster Mini, adapters, and all other RetroStage products can be found [on the RetroStage Online Store](https://retrostage.net/).
+The RetroBlaster Mini, adapters, and all other RetroStage products can be found on the [RetroStage Online Store](https://retrostage.net/).
 
 Please select your RetroBlaster model below:
 
