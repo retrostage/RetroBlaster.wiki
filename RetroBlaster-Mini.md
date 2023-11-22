@@ -331,3 +331,7 @@ With your RetroBlaster USB-C cable **unplugged**, short the two pins shown in th
 **Q**: RETROBLASTER SOFTWARE CRASHES WITH A ".NET" ERROR...WHAT HAPPENED?
 
 **A**: You need to install Microsoft .NET 4.0 or higher. .NET 4.0 is included in the “drivers” folder of the RetroBlaster software.
+
+# Support
+
+For any support inquiries that aren't covered by this Wiki, you can [email](mailto:support@retrostage.net), contact us on [Twitter (X)](https://twitter.com/RetroStage_PCB), or join the [RetroStage Hub on Discord](https://discord.com/invite/n5BE7jNGGE).
