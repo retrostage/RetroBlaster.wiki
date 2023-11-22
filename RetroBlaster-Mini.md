@@ -215,4 +215,119 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 
 - **Write FlashRAM**: This will write FlashRAM save game data to any retail N64 game cartridge.
 
+### Sega Genesis/MD/32x Adapter Tab
 
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/ae7efaae-48ef-4258-9729-6399b86bc099)
+
+- **Write ROM**: This allows writing Sega Genesis/MegaDrive or 32x ROM files to our Sega Blaster products. Select your game ROM, and writing will begin. Please note that games that use enhancement chips like Virtua Racing are not supported.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **^^We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.^^**
+
+- **Dump ROM**: This will dump your Sega Genesis/MegaDrive or 32x game data into a ROM file that you can use in your favorite emulator, flash cart, or Sega Blaster. File size is detected automatically, but if you have the "Manual Dump Size" box checked it will prompt you to enter the amount of data you want to dump in KB (kilobytes).
+
+- **Write SRAM**: This will write save game data to any Sega Genesis/MegaDrive or 32x game cartridge (including our Sega Blaster). 
+
+- **Dump SRAM**: This will dump the save data from any Sega Genesis/MegaDrive or 32x game (including our Sega Blaster), which you can then use with any emulator, flash cart, or Sega Blaster. You will need to make sure both the game and the save file have the same game name (ex - "King Colossus.md" and "King Colossus.srm").
+
+### TG-16/PCE Adapter Tab
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/d6946b09-8f62-4dc8-ac2f-2a737dbe5f6a)
+
+This is interfacing with Turbo Grafx 16 and PC Engine HuCards, as well as our Turbo Blaster rewritable HuCards.
+
+- **Write ROM**: This allows writing TG-16 / PCE ROM files to our Turbo Blaster products. If using with PC Engine consoles, you will need to check the "Bit Swap for PC Engine" checkbox. For Turbo Grafx consoles, leave that checkbox unchecked. Please note that games over 1MB (1 MegaByte) are not supported on the Turbo Blaster.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **^^We do not condone piracy, and recommend only using your own legally owned game data. Please use this feature responsibly.^^**
+
+- **Dump PCE HuCard**: This will dump your PC Engine HuCard into a ROM file that you can use in your favorite emulator, flash cart, or Turbo Blaster. 
+
+- **Dump TG-16 HuCard**: This will dump your Turbo Grafx 16 HuCard into a ROM file that you can use in your favorite emulator, flash cart, or Turbo Blaster. 
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **IMPORTANT: You must select the right type of HuCard when dumping. You cannot dump a PC Engine HuCard with the "Dump TG-16 HuCard" button, and vice versa, otherwise your dump will not work.**
+
+### Misc Adapter Tab
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/0cdda608-6ae3-458e-bdff-aa2499bbc83f)
+
+This tab is used for things that aren’t specifically game related.
+
+At the time of writing this guide, there are two features here - Dumping N64 GameShark firmware, or writing new firmware to one. N64 GameShark devices were notorious for being buggy due to various issues. Lots of times the device could become a brick due to corrupted firmware. Now you can fix your N64 GameShark devices by writing new firmware to them!
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **ALWAYS DUMP YOUR ORIGINAL GAMESHARK FIRMWARE BEFORE WRITING A NEW ONE!**
+
+N64 GS devices are inserted just like any standard N64 game, with the label facing towards the "Label Side" text on the N64 Mini adapter.
+
+- **Dump N64 GameShark Firmware**: This will dump the existing firmware from the N64 GameShark. Name your file and click the Save button. Keep this file somewhere safe, because if you accidentally brick your GS by writing the wrong firmware you can always write this file back to it.
+
+- **Write N64 GameShark Firmware**: Select the new firmware file you want to write. Ideally, you only want to write firmware that is for your same hardware version, but lots of users have had luck writing firmware from a different hardware version to their device. If you try one and it doesn’t work, just try a different version. Worst case scenario is you don’t find one that works, in which case just write your original firmware back to the device.
+
+## Updating Firmware
+
+The RetroBlaster Mini has a built-in custom bootloader, which allows firmware updates to be easily integrated into our RetroBlaster software.
+
+### Download the Update File
+
+Head to the [RetroStage GitHub page](https://github.com/retrostage/RetroBlaster) or to the [RetroBlaster Mini product page](https://retrostage.net/?product=retroblaster-mini-programmer-dumper) to get the latest firmware update for the RetroBlaster Mini.
+
+### Prepare RetroBlaster Mini
+
+Once you have the update file, you need to get your RetroBlaster Mini ready for the update:
+
+1) Plug your RetroBlaster Mini into your PC with a USB-C cable.
+2) Open the RetroBlaster software, click on the **File** menu and select **Update Firmware**.
+3) Select your update file. If your current firmware version matches the file you downloaded, the process will abort as no update is needed.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **IMPORTANT: If the RetroBlaster software states there is a problem with your update file, it may be corrupt or not an approved RetroBlaster Mini update file. If this happens, go back to the "Download the Update File" step and start again**
+
+4) If the update file is different than your current firmware version, an update will begin. **DO NOT UNPLUG YOUR RETROBLASTER MINI DURING THE UPDATE PROCESS!**
+
+5) Once the update is complete, a window will pop up with that the update was completed successfully and will show you the new firmware version number running on your RetroBlaster Mini. Your RetroBlaster Mini is now updated!
+
+## Troubleshooting Firmware Update Issues
+
+If you run into an error during a firmware update, check the Activity LED on your RetroBlaster Mini:
+
+- Solid blue color: Your RetroBlaster Mini is still in Bootloader mode. Reboot your RetroBlaster (unplug and replug USB cable), and see if the Activity LED goes back to solid blue. If it does, go back to the "Download the Update File" section and make sure you downloaded the correct update file, then try the update process again. If you aren't able to get the update to complete, contact RetroStage support for assistance.
+
+- Blinks and turns off: Your RetroBlaster Mini failed to update properly, or got corrupted during the update. Try to run the Update process again from the RetroBlaster software. If you get an error that the RetroBlaster Mini failed to connect, you will need to force it back into Bootloader mode. See below for more information.
+
+**If your RetroBlaster Mini seems to be corrupted, you can force it into Bootloader mode to continue the normal Update process.**
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/4bc0ced2-b651-436a-a0e4-2768d0e1a2a6)
+
+With your RetroBlaster USB-C cable **unplugged**, short the two pins shown in the picture together with a paper clip, safety pin or any other conductive wire, and then plug in your USB-C cable to the RetroBlaster Mini. You should see the Activity light flash and then stay solid blue. Your RetroBlaster Mini is now in Bootloader mode, and the wire/paper clip can be removed. Proceed with doing a Firmware update normally.
+
+
+## FAQ
+
+**Q**: RETROBLASTER SOFTWARE CAN’T FIND THE DEVICE ON WINDOWS 7 (OR XP)
+
+**A**: You need to run the “serial_install.exe” program found in the “drivers” folder with your RetroBlaster software. Right click the program and select “Run as administrator’, then follow the prompts. This installs the USB CDC driver that the RetroBlaster software requires. Windows 10 and up have driver support natively.
+
+**Q**: HOW DO I USE THIS ON MY MAC / LINUX MACHINE?
+
+**A**: You can't, officially, at this time. Only Windows is supported officially. While you can get around this by running a Windows VM on your Linux or Mac, if you run into driver issues or other strange behavior we can't provide support. 
+
+**Q**: MY GAME DUMP DOESN’T WORK OR IS GLITCHY. WHY?
+
+**A**: The most common reason for failed game dumps is the game's connector is dirty. A great method to clean them is a Q-tip (cotton swab) and some isopropyl alcohol. Put some alcohol on the swab, and rub it along both sides of the game’s connector vigorously. Let it dry for a minute, and then try to dump the game again.
+
+**Q**: MY BLASTER CARTRIDGE GIVES AN ERROR “Flash ROM type not found!”. WHY?
+
+**A**: You may have the Blaster inserted incorrectly, or you're using a non-RetroStage branded cartridge, or there was a hardware error on the Blaster. Contact RetroStage Support for assistance.
+
+**Q**: WHICH WAY DO I INSERT A GAME?
+
+**A**: If the game is in a cartridge shell, the label side will ALWAYS face the "Label Side" text on the Mini adapter. If it’s a handheld console game like GameBoy or uses HuCards (TG-16), the label will face upward towards your ceiling.
+
+**Q**: WHICH WAY DO I INSERT A FAMICOM, SNES, or N64 BLASTER CARTRIDGE?
+
+**A**: If it’s installed in a cartridge, then the label side of the cartridge faces the "Label Side" text on the SNES or N64 Mini adapter. If it’s not in a cartridge shell, then the components on the Blaster will face towards the "Component Side" text. SNES and N64 (and Famicom) are the only cartridges that have the circuit board sit “backwards” when in a console.
+
+**Q**: MY N64 GAME WROTE FINE, BUT WON’T BOOT. WHY?
+
+**A**: Make sure the game you wrote is from the same region as your N64. Writing a PAL game to your Blaster will make it not work in an NTSC machine, and vice versa. Also, make sure your game works in an Emulator - if it doesn't boot in an emulator, it almost definitely won't boot on the console.
+
+**Q**: RETROBLASTER SOFTWARE CRASHES WITH A ".NET" ERROR...WHAT HAPPENED?
+
+**A**: You need to install Microsoft .NET 4.0 or higher. .NET 4.0 is included in the “drivers” folder of the RetroBlaster software.
