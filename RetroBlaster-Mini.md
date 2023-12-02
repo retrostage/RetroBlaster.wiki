@@ -24,6 +24,8 @@
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/29b72f3f-8637-470d-acaf-ac70d469f4c6)
 
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c60ad723-33f9-4a3a-bc29-d3ae97323221) **IMPORTANT - Make sure your Mini adapter is inserted STRAIGHT into the slot, otherwise you may short out pins or accidentally put your RetroBlaster Mini into update mode.
+
 5) Now insert your game onto the Mini Adapter as shown below:
 
 ![image](https://github.com/retrostage/RetroBlaster/assets/31593627/a6f1feb2-ab66-47d7-8ed5-be5ccf4d623b)
