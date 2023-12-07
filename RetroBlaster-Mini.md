@@ -18,7 +18,7 @@
 ## How To Set Up
 
 1) Insert the small end of the included USB-C cable into your RetroBlaster Mini, and the other end into your PC.
-2) Download the latest version of the RetroBlaster software from [the RetroStage store directly](https://retrostage.net/?product=retroblaster-mini-programmer-dumper), or from the [RetroBlaster GitHub page](https://github.com/retrostage/RetroBlaster) in the "Releases" section. **IMPORTANT - The RetroBlaster Mini will not work on any version below 2.2.0**
+2) Download the latest version of the RetroBlaster software from [the RetroStage store directly](https://retrostage.net/?product=retroblaster-mini-programmer-dumper), or from the [RetroBlaster GitHub page](https://github.com/retrostage/RetroBlaster/releases) in the "Releases" section. **IMPORTANT - The RetroBlaster Mini will not work on any version below 2.2.0**
 3) Unzip the RetroBlaster software to your PC and open the main "RetroBlaster**x.xx**.exe", where **x.xx** is the version number.
 4) Insert your Mini Adapter as shown below:
 
