@@ -223,13 +223,27 @@ After you've selected which mapper/board type, click on "Write ROM" then select 
 
 - **Dump FlashRAM**: This will dump the FlashRAM save data from a N64 game. If the game you have inserted doesn't use this save type, you will be prompted to use a different option, unless the "Manual Save Dump" checkbox is checked. 
 
-**IMPORTANT** You will need to make sure both the game and the save file have the same name (ex - "Zelda 64.z64" and "Zelda 64.sra").
-
 - **Write SRAM**: This will write SRAM save game data to any N64 game cartridge (including our N64 Blaster).
 
 - **Write EEPROM**: This will write EEPROM save game data to any retail N64 game cartridge (including our N64 Blaster).
 
 - **Write FlashRAM**: This will write FlashRAM save game data to any retail N64 game cartridge.
+
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/c0eecae5-a649-4035-81ad-c1373bae5b6e) **WHEN DUMPING SRAM OR FLASHRAM:**
+SRAM and FlashRAM save types are dumped in their native data format, which means that they'll need to be byte-swapped before you can use them in an emulator. This is NOT required for EEPROM saves.
+
+To quickly change the SRAM or FlashRAM save into one that is compatible with emulators, download the [ED64-SaveSwap program](https://consolemods.org/wiki/images/a/a4/ED64-Saveswap.zip).
+
+When you run the program, you will be immediately prompted for a save file. Navigate to where you saved the save dump from your N64 game, and select the file you dumped. Next you will see a screen that looks like the one below. In this example, we'll be converting our save dump from “Legend of Zelda: Majora’s Mask’, which uses FlashRAM.
+
+![image](https://github.com/retrostage/RetroBlaster/assets/31593627/d563cc83-349a-44be-96ef-4f0c1c728a0d)
+
+
+Once you click “Convert file”, it will convert it for you. Now you're ready to use your save in an emulator. You'll notice a “[Your file name].bak” file show up with the same file name as your save file. That is a backup made automatically. Just rename the “.bak” extension back to “.sra” for SRAM, or “fla” for FlashRAM.
+
+**NOTE:** To use an emulator SRAM or FlashRAM save on the N64 Blaster, you follow all the same above steps, and it will convert the save back to its native format so the N64 Blaster can use it.
+
 
 ------
 
