@@ -302,11 +302,12 @@ To write new firmware, click the Write button. Select the new firmware file you 
 
 ## **Updating Firmware**
 
-In the RetroBlaster software folder, there are two sub-folders - “drivers” and “firmware files”. Both are needed in order to get set up for updating the firmware on the RetroBlaster hardware.
+In the RetroBlaster software folder, there is a sub-folder called “drivers”. Depending on your version of Windows, this may be needed in order to get set up for updating the firmware on the RetroBlaster hardware.
+
 
 ### **Getting Started**
 
-First, open the “firmware files” folder and install the “JRE- Flip Installer - 3.4.7.112.exe” program. This is the program that will allow us to replace the firmware with a new one. Once that has installed, remove any game cartridge from the RetroBlaster and set the voltage switch to 5V.
+First, download the Atmel FLIP program - this is needed to install the firmware to your RetroBlaster. [Download that here](https://retrostage.net/wp-content/uploads/2024/05/Atmel_Flip_installer.zip). This is the program that will allow us to replace the old firmware with the new one. Once that has installed, remove any game cartridge from the RetroBlaster and set the voltage switch to 5V.
 
 Then, make sure the RetroBlaster is plugged into an available USB port on your computer, and once it boots up (you'll see the Activity LED blink a few times), hit the DFU button on the RetroBlaster device. You'll hear a USB disconnect/reconnect sound, but you'll notice the LED on the RetroBlaster didn’t blink again. That means it’s now in DFU mode - which is what we want!
 
