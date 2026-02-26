@@ -119,4 +119,51 @@ Supported operators are: >>, <<, &, |
 
 Addition, subtraction, multiplication, parentheses, or complex expressions are not supported.
 
+### MMC1 Special Instructions
 
+MMC1 requires serial writes. Use 'MMC1WRITE' instead of 'WRITE' for any MMC1 (mapper 1), or MMC1 variant, game.
+'MMC1WRITE' automatically performs the required serial writes.
+
+`INIT:`
+
+`WRITE 000 0x80`
+
+`MMC1WRITE 000 0x1C`
+
+`PRG:`
+
+`MMC1WRITE $E000 PRG_BANK`
+
+`CHR:`
+
+`MMC1WRITE $A000 CHR_BANK`
+
+## Saving / Loading Scripts
+
+You can save a script you've been working on by clicking the `Save Script...` button, or you can load an existing script using `Load Script...`.
+This is a great way to keep the script for later use, or share it with others. The scripts are saved as simple `.txt` files.
+
+## Common Mistakes
+
+Missing `$` in address:
+
+Wrong:
+`WRITE 8000 0x01`
+
+Correct:
+`WRITE $8000 0x01`
+
+Using decimal instead of hex:
+
+Wrong:
+`WRITE $8000 3`
+
+Correct:
+`WRITE $8000 0x03`
+
+Using unsupported operators:
+`Only >>, <<, &, and | are supported.`
+
+## Final Notes
+
+This feature is still experimental, but it is a great tool that everyone should learn to use.
