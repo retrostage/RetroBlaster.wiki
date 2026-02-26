@@ -101,21 +101,21 @@ Can be omitted entirely if the mapper doesn't require any extra steps.
 
 Shift Right:
 
-WRITE $8000 PRG_BANK >> 0x01
+`WRITE $8000 PRG_BANK >> 0x01`
 
 Shift Left:
 
-WRITE $8000 PRG_BANK << 0x01
+`WRITE $8000 PRG_BANK << 0x01`
 
 Mask:
 
-WRITE $8000 PRG_BANK & 0x03
+`WRITE $8000 PRG_BANK & 0x03`
 
 OR:
 
-WRITE $8000 PRG_BANK | 0x80
+`WRITE $8000 PRG_BANK | 0x80`
 
-Supported operators are: >>, <<, &, |
+Supported operators are: `>>, <<, &, |`
 
 Addition, subtraction, multiplication, parentheses, or complex expressions are not supported.
 
