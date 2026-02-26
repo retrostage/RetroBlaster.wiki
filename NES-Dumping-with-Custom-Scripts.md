@@ -197,6 +197,12 @@ Using our Megaman 3 info that we collected earlier, let's put it all together.
 
 ![image](https://retrostage.net/wp-content/uploads/2026/02/Capture3.png)
 
+In our case, Megaman 3 uses this exact information, so we just have to run the default script. That's it!
+
+Play around and try different settings and scripts. The `Code Preview` section will let you know if you've entered anything invalid in the script, so some trial and error doesn't hurt!
+
+------
+
 ## Saving / Loading Scripts
 
 You can save a script you've been working on by clicking the `Save Script...` button, or you can load an existing script using `Load Script...`.
