@@ -84,7 +84,9 @@ Head to the [Wiki](https://www.nesdev.org/wiki/Mapper) and click on mapper 004. 
 
 ![image](https://retrostage.net/wp-content/uploads/2026/02/Capture4.png)
 
-At a quick glance, we can see on the left that the `Bank Select` register is `$8000-$9FFE`, and the `Bank Data` register is `$8001-$9FFF`. So we'll be using `$8000` and `$8001` for our registers
+At a quick glance, we can see on the left that the `Bank Select` register is `$8000-$9FFE`, and the `Bank Data` register is `$8001-$9FFF`. So we'll be using `$8000` and `$8001` for our registers. MMC3 uses both registers for changing ROM banks, where lots of mappers will just use a single register.
+
+On the right, we can see `PRG ROM WINDOW` shows 3 options: `8K + 8K + 16K`. Let's use standard 8KB banks, so 
 
 ------
 
