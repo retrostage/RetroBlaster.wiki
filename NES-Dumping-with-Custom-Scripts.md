@@ -43,6 +43,51 @@ the user some insight into what is happening behind the scenes.
 
 ------
 
+## Finding your game info
+
+You will need to do some sleuthing for manually dumping your game, since there are some very important pieces of info that the Script will need.
+
+### NES Cart Database
+
+First, head over to the [NES Cart Database](https://nescartdb.com/) , and enter your game name in the `Quick Search` window.
+
+![image](https://private-user-images.githubusercontent.com/31593627/284983595-af4797d5-5cce-4baf-949e-33fba9351b00.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzIxMzY0NTIsIm5iZiI6MTc3MjEzNjE1MiwicGF0aCI6Ii8zMTU5MzYyNy8yODQ5ODM1OTUtYWY0Nzk3ZDUtNWNjZS00YmFmLTk0OWUtMzNmYmE5MzUxYjAwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjAyMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwMjI2VDIwMDIzMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgzOTU4Njc0MGE3MTNjMWQ4ZmI2OGEyM2RhODZiZTE0MTE1YzYxN2JiMzE4MWVjNWQ4OTEzZGI5MTU1YzBkZjkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.XcH1JfOiVNXA_-Mov1mQ5PMkgMJA5wU6LW0r-hgJq_4)
+
+![image](https://private-user-images.githubusercontent.com/31593627/284984187-f70d70a4-3a74-483f-b217-0665cc264d73.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzIxMzY0NTIsIm5iZiI6MTc3MjEzNjE1MiwicGF0aCI6Ii8zMTU5MzYyNy8yODQ5ODQxODctZjcwZDcwYTQtM2E3NC00ODNmLWIyMTctMDY2NWNjMjY0ZDczLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjAyMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwMjI2VDIwMDIzMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIzMzE0ODhkMTJkYzM4NWFjYjQ4OGI5YzU3M2UxMGVjZTIzZjQyNjAyNjk4YWZlOWI5NWVkM2M1NzU5OTU3OTgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.wH5zHLn3HIL2s0hdbWZ7wd4jK1tDlBilQI8pQEgPCiQ)
+
+There is a lot of info here, but we only need a few pieces:
+
+![image](https://retrostage.net/wp-content/uploads/2026/02/info.png)
+
+What this tells us is the game has:
+
+`256KB PRG`
+
+`128KB CHR`
+
+`INES Mapper 4`
+
+`Mirroring : Mapper Ctrl`
+
+`Battery Present : No`
+
+`0KB WRAM`
+
+
+We will use that information to run our script later!
+
+### Getting Mapper Information
+
+We will be using the fantastic NesDev Wiki to help us find the important information for our game. In our example, we know that Megaman 3 uses INES Mapper 4 MMC3.
+
+Head to the [Wiki](https://www.nesdev.org/wiki/Mapper) and click on mapper 004. You will be taken to the MMC3 page:
+
+![image](https://retrostage.net/wp-content/uploads/2026/02/Capture4.png)
+
+At a quick glance, we can see on the left that the `Bank Select` register is `$8000-$9FFE`, and the `Bank Data` register is `$8001-$9FFF`. So we'll be using `$8000` and `$8001` for our registers
+
+------
+
 ## The Script
 
 If you selected a Mapper Preset, you will see a script for that mapper appear in the **Dumping Script** window. You can edit this, or run it as-is, depending on what your game/mapper requires.
@@ -137,6 +182,14 @@ MMC1 requires serial writes. Use 'MMC1WRITE' instead of 'WRITE' for any MMC1 (ma
 `CHR:`
 
 `MMC1WRITE $A000 CHR_BANK`
+
+------
+
+## Full Example
+
+Using our Megaman 3 info that we collected earlier, let's put it all together.
+
+![image](https://retrostage.net/wp-content/uploads/2026/02/Capture3.png)
 
 ## Saving / Loading Scripts
 
