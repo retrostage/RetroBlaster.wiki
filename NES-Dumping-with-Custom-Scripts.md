@@ -168,7 +168,7 @@ OR:
 
 Supported operators are: `>>, <<, &, |`
 
-Addition, subtraction, multiplication, parentheses, or complex expressions are not supported.
+Addition, subtraction, multiplication, or complex expressions are not supported.
 
 ### MMC1 Special Instructions
 
